@@ -49,3 +49,4 @@ Here are step-by-step instructions to set up the necessary libraries and package
    npm run dev
    ```
 5. **View the website:** Open your browser and go to the link provided in your terminal (usually `http://localhost:5173`).
+git practice: working with feature/hotel-booking branch
